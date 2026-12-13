@@ -11,18 +11,6 @@
   },
   "tasks": [
     {
-      "id": "T-001",
-      "name": "DBR 日报自动生成",
-      "agent": "砾石",
-      "status": "running"
-    },
-    {
-      "id": "T-002",
-      "name": "访店日报定时任务",
-      "agent": "砾石",
-      "status": "running"
-    },
-    {
       "id": "T-003",
       "name": "DD深折扣日报",
       "agent": "砾石",
@@ -32,12 +20,6 @@
       "id": "T-004",
       "name": "BD深折扣日报",
       "agent": "砾石",
-      "status": "running"
-    },
-    {
-      "id": "T-005",
-      "name": "Business Platform 看板更新",
-      "agent": "阿奇",
       "status": "running"
     },
     {
@@ -51,12 +33,6 @@
       "name": "天天AI团队日报",
       "agent": "天天",
       "status": "running"
-    },
-    {
-      "id": "T-008",
-      "name": "New Signing Daily Report",
-      "agent": "砾石",
-      "status": "error"
     },
     {
       "id": "T-009",
