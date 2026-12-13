@@ -11,36 +11,6 @@
   },
   "tasks": [
     {
-      "id": "T-003",
-      "name": "DD深折扣日报",
-      "agent": "砾石",
-      "status": "running"
-    },
-    {
-      "id": "T-004",
-      "name": "BD深折扣日报",
-      "agent": "砾石",
-      "status": "running"
-    },
-    {
-      "id": "T-006",
-      "name": "灰灰每日情报简报",
-      "agent": "灰灰",
-      "status": "running"
-    },
-    {
-      "id": "T-007",
-      "name": "天天AI团队日报",
-      "agent": "天天",
-      "status": "running"
-    },
-    {
-      "id": "T-009",
-      "name": "AI看板项目-周五更新",
-      "agent": "阿奇",
-      "status": "error"
-    },
-    {
       "id": "T-010",
       "name": "HQ 每日数据更新",
       "agent": "阿奇",
@@ -56,18 +26,6 @@
       "id": "T-012",
       "name": "每日协作账单",
       "agent": "阿奇",
-      "status": "running"
-    },
-    {
-      "id": "T-013",
-      "name": "SK-Worker Watchdog",
-      "agent": "砾石",
-      "status": "running"
-    },
-    {
-      "id": "T-014",
-      "name": "shop-api-keepalive",
-      "agent": "砾石",
       "status": "running"
     }
   ],
