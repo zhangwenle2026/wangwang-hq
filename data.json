@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T12:07:14.394544+08:00",
+  "updated": "2026-12-16T13:05:02.191821+08:00",
   "hud": {
     "_comment": "AI 工作量统计 — 阿奇每次完成任务后手动/自动更新",
     "tokenToday": 50000,
@@ -7,7 +7,7 @@
     "codeToday": 11074,
     "codeYest": 11074,
     "tasksToday": 3,
-    "tasksTotal": 4
+    "tasksTotal": 2
   },
   "tasks": [
     {
@@ -121,9 +121,9 @@
     "skills": 56,
     "caps": 5,
     "apps": 5,
-    "tasks": 4,
+    "tasks": 2,
     "members": 6,
-    "cronJobs": 4,
+    "cronJobs": 2,
     "pitfalls": 3
   }
 }
